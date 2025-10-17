@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+html,body{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family : Neue;
+    src : url('/NeueBrucke.ttf');
+}
+
+@font-face {
+    font-family : font1;
+    src : url('/font1.ttf');
+}
+
+@font-face {
+    font-family : font2;
+    src : url('/font2.otf');
+}
+
+@font-face {
+    font-family : font3;
+    src : url('/font3.ttf');
+}
+
+
+@font-face {
+    font-family : font4;
+    src : url('/font7.woff2');
+}
+
