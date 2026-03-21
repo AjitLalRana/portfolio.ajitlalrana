@@ -1,11 +1,21 @@
-import React from 'react'
+import React from "react";
+import { useGSAP } from "@gsap/react";
+import { Link } from "react-router-dom";
+import About from "../components/About";
+import KnownTechnologies from "../components/KnownTechnologies";
+import CardSwap, { Card } from "../bits/CardSwap";
 
 const Firstpage = () => {
   return (
-    <div className='w-full h-screen bg-zinc-900 border-none text-white'>
-      firstpage
-    </div>
-  )
-}
+    <div className="w-full relative overflow-hidden">
+      <div className="w-full  bg-zinc-950">
+        <About />
+        
 
-export default Firstpage
+        <KnownTechnologies />
+      </div>
+    </div>
+  );
+};
+
+export default Firstpage;
